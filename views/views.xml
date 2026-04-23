@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+  <!-- FORM VIEW -->
+  <record model="ir.ui.view" id="mirror_permissions_form">
+    <field name="name">mirror_permissions.form</field>
+    <field name="model">mirror_permissions.mirror_permissions</field>
+    <field name="arch" type="xml">
+
+      <form string="Mirror Permissions">
+
+        <!-- USUÁRIO BASE -->
+        <group>
+          <group>
+            <field name="base_user_id" string="Reference User" />
+          </group>
+        </group>
+
+        <div class="alert alert-info">
+          The permissions of this user will be applied to the selected users.
+        </div>
+
+        <!-- LAYOUT 2 COLUNAS -->
+        <group col="2">
+
+          <!-- COLUNA ESQUERDA - GRUPOS -->
+          <group string="User Permissions">
+            <field name="group_ids"
+              widget="many2many_tags"
+              options="{'no_create': True}"
+              string="Groups" />
+          </group>
+
+          <!-- COLUNA DIREITA - USUÁRIOS DESTINO -->
+          <group string="Apply To">
+            <field name="target_user_ids"
+              widget="many2many_tags"
+              domain="[('id', '!=', base_user_id)]"
+              string="Users" />
+          </group>
+
+        </group>
+
+        <!-- FOOTER -->
+        <footer>
+          <button name="action_apply_groups"
+            type="object"
+            string="Apply"
+            class="btn-primary" />
+
+          <button string="Cancel"
+            special="cancel"
+            class="btn-secondary" />
+        </footer>
+
+      </form>
+
+    </field>
+  </record>
+
+  <!-- ACTION -->
+  <record id="action_user_group_copy_wizard" model="ir.actions.act_window">
+    <field name="name">Mirror Permissions</field>
+    <field name="res_model">mirror_permissions.mirror_permissions</field>
+    <field name="view_mode">form</field>
+    <field name="target">new</field>
+  </record>
+
+  <!-- MENU -->
+  <menuitem
+    id="menu_user_group_copy"
+    name="Mirror Permissions"
+    parent="base.menu_users"
+    action="action_user_group_copy_wizard"
+  />
+
+</odoo>

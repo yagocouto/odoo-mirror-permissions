@@ -1,0 +1,120 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* mirror_permissions
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20260409\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-20 14:02+0000\n"
+"PO-Revision-Date: 2026-04-20 14:02+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: mirror_permissions
+#: model:ir.model.fields,help:mirror_permissions.field_mirror_permissions_mirror_permissions__group_ids
+msgid "Access groups to be assigned to the selected users."
+msgstr "Grupos de acesso a serem atribuídos aos usuários selecionados."
+
+#. module: mirror_permissions
+#: model_terms:ir.ui.view,arch_db:mirror_permissions.mirror_permissions_form
+msgid "Apply"
+msgstr "Aplicar"
+
+#. module: mirror_permissions
+#: model_terms:ir.ui.view,arch_db:mirror_permissions.mirror_permissions_form
+msgid "Apply"
+msgstr "Aplicar"
+
+#. module: mirror_permissions
+#: model_terms:ir.ui.view,arch_db:mirror_permissions.mirror_permissions_form
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. module: mirror_permissions
+#: model:ir.model.fields,field_description:mirror_permissions.field_mirror_permissions_mirror_permissions__create_uid
+msgid "Created by"
+msgstr "Criado por"
+
+#. module: mirror_permissions
+#: model:ir.model.fields,field_description:mirror_permissions.field_mirror_permissions_mirror_permissions__create_date
+msgid "Created on"
+msgstr "Criado em"
+
+#. module: mirror_permissions
+#: model:ir.model.fields,field_description:mirror_permissions.field_mirror_permissions_mirror_permissions__display_name
+msgid "Display Name"
+msgstr "Nome de exibição"
+
+#. module: mirror_permissions
+#: model:ir.model.fields,field_description:mirror_permissions.field_mirror_permissions_mirror_permissions__group_ids
+#: model_terms:ir.ui.view,arch_db:mirror_permissions.mirror_permissions_form
+msgid "Groups"
+msgstr "Grupos"
+
+#. module: mirror_permissions
+#: model:ir.model.fields,field_description:mirror_permissions.field_mirror_permissions_mirror_permissions__id
+msgid "ID"
+msgstr "ID"
+
+#. module: mirror_permissions
+#: model:ir.model.fields,field_description:mirror_permissions.field_mirror_permissions_mirror_permissions__write_uid
+msgid "Last Updated by"
+msgstr "Última atualização por"
+
+#. module: mirror_permissions
+#: model:ir.model.fields,field_description:mirror_permissions.field_mirror_permissions_mirror_permissions__write_date
+msgid "Last Updated on"
+msgstr "Última atualização em"
+
+#. module: mirror_permissions
+#: model:ir.actions.act_window,name:mirror_permissions.action_user_group_copy_wizard
+#: model:ir.ui.menu,name:mirror_permissions.menu_user_group_copy
+#: model_terms:ir.ui.view,arch_db:mirror_permissions.mirror_permissions_form
+msgid "Mirror Permissions"
+msgstr "Espelhar Permissões"
+
+#. module: mirror_permissions
+#: model:ir.model.fields,field_description:mirror_permissions.field_mirror_permissions_mirror_permissions__base_user_id
+#: model_terms:ir.ui.view,arch_db:mirror_permissions.mirror_permissions_form
+msgid "Reference User"
+msgstr "Usuário de referência"
+
+#. module: mirror_permissions
+#: model:ir.model.fields,help:mirror_permissions.field_mirror_permissions_mirror_permissions__base_user_id
+msgid ""
+"Select the user whose permissions and access groups will be used as the "
+"template."
+msgstr "Selecione o usuário cujas permissões e grupos de acesso serão usados ​​como modelo"
+
+#. module: mirror_permissions
+#: model:ir.model.fields,help:mirror_permissions.field_mirror_permissions_mirror_permissions__target_user_ids
+msgid ""
+"Select the users who will receive the permissions and access groups defined "
+"in this wizard."
+msgstr "Selecione os usuários que receberão as permissões e os grupos de acesso definidos."
+
+#. module: mirror_permissions
+#: model_terms:ir.ui.view,arch_db:mirror_permissions.mirror_permissions_form
+msgid "The permissions of this user will be applied to the selected users."
+msgstr "As permissões deste usuário serão aplicadas aos usuários selecionados."
+
+#. module: mirror_permissions
+#: model_terms:ir.ui.view,arch_db:mirror_permissions.mirror_permissions_form
+msgid "User Permissions"
+msgstr "Permissões do usuário"
+
+#. module: mirror_permissions
+#: model:ir.model.fields,field_description:mirror_permissions.field_mirror_permissions_mirror_permissions__target_user_ids
+#: model_terms:ir.ui.view,arch_db:mirror_permissions.mirror_permissions_form
+msgid "Users"
+msgstr "Usuários"
+
+#. module: mirror_permissions
+#: model:ir.model,name:mirror_permissions.model_mirror_permissions_mirror_permissions
+msgid "mirror_permissions.mirror_permissions"
+msgstr ""
