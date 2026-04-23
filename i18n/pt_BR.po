@@ -109,6 +109,11 @@ msgid "User Permissions"
 msgstr "Permissões do usuário"
 
 #. module: mirror_permissions
+#: model_terms:ir.ui.view,arch_db:mirror_permissions.mirror_permissions_form
+msgid "Apply To"
+msgstr "Aplicar para"
+
+#. module: mirror_permissions
 #: model:ir.model.fields,field_description:mirror_permissions.field_mirror_permissions_mirror_permissions__target_user_ids
 #: model_terms:ir.ui.view,arch_db:mirror_permissions.mirror_permissions_form
 msgid "Users"
