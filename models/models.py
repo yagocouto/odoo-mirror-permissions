@@ -18,6 +18,7 @@ class MirrorPermissions(models.TransientModel):
     target_user_ids = fields.Many2many(
         "res.users",
         string="Users",
+        required=True,
         help="Select the users who will receive the permissions and access groups defined in this wizard.",
     )
 
