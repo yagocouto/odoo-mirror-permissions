@@ -18,6 +18,7 @@ class MirrorPermissions(models.TransientModel):
     target_user_ids = fields.Many2many(
         "res.users",
         string="Users",
+        required=True,
         help="Select the users who will receive the permissions and access groups defined in this wizard.",
     )
 
@@ -52,3 +53,13 @@ class MirrorPermissions(models.TransientModel):
                         ]  # 6 replace (substituir tudo)
                     }
                 )
+
+        return {
+            "type": "ir.actions.client",
+            "tag": "display_notification",
+            "params": {
+                "message": "Permissões aplicadas com sucesso.",
+                "type": "success",
+                "stycky": False,
+            },
+        }
