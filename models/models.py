@@ -53,3 +53,13 @@ class MirrorPermissions(models.TransientModel):
                         ]  # 6 replace (substituir tudo)
                     }
                 )
+
+        return {
+            "type": "ir.actions.client",
+            "tag": "display_notification",
+            "params": {
+                "message": "Permissões aplicadas com sucesso.",
+                "type": "success",
+                "stycky": False,
+            },
+        }
